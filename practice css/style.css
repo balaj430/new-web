@@ -1,0 +1,38 @@
+.box {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium
+
+
+    width: 200px;
+    height: 200px;
+    border: 20px solid blueviolet
+}
+.box{
+box-shadow: 5px 10px 20px 10px yellowgreen
+}
+/* .inline-block-box {
+    display:inline;
+    background-color: blue;
+    width: 90pxpx;
+    padding: 50px;
+} */
+ /* .inline-box {
+    display: inline;
+    background: #ffeb3b;
+    padding: 10px;
+} */
+.block-box {
+    display: block;
+background: #4caf50;
+text-decoration: underline;
+    margin: 10px 0;
+}
+.hidden-box {
+    visibility: hidden;
+}
+
+
